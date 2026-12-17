@@ -1,0 +1,135 @@
+{
+  "profile": {
+    "full_name": "Risky (AgentDudul)",
+    "headline": "Fullstack Engineer, Homelab Architect & Network Tinkerer",
+    "bio": "Membangun ekosistem aplikasi web, automasi Raspberry Pi 400, integrasi RouterOS, dan sistem AI lokal dengan fokus efisiensi dan keamanan.",
+    "location": "Bali, Indonesia",
+    "availability_badge": "Terbuka untuk Kolaborasi & Proyek Klien",
+    "nametag_role": "FULLSTACK & HOMELAB",
+    "nametag_code": "AD-2026-DEV",
+    "bg_preset": "aurora_grid",
+    "model_3d_url": "",
+    "avatar_url": "",
+    "social_links": [
+      { "label": "GitHub", "url": "https://github.com/frengky21" },
+      { "label": "Portal Utilitas", "url": "https://agentdudul.my.id" }
+    ],
+    "updated_at": "2026-12-17T00:00:00Z"
+  },
+  "journey": [
+    {
+      "id": "jrn_1",
+      "kind": "work",
+      "title": "Backend Developer Intern (BIMAONE)",
+      "organization": "PT Bima Sakti Sanjaya",
+      "period_label": "2026 — Sekarang",
+      "summary": "Merancang dan membangun modul inventori, stok, dan dokumen transaksi berbasis Go & Clean Architecture.",
+      "tags": ["Golang", "PostgreSQL", "Clean Architecture"],
+      "is_featured": true,
+      "sort_order": 1,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "jrn_2",
+      "kind": "achievement",
+      "title": "Arsitektur Ekosistem AgentDudul Platform",
+      "organization": "Homelab Raspberry Pi 400",
+      "period_label": "2026",
+      "summary": "Menyatukan 7 layanan web (Portal 19 Fitur, WBR, Aspirasi, OpenWA, MikroTik v6, Dashboard Pusat, & Portofolio) dalam 1 biner Go hemat RAM.",
+      "tags": ["Golang", "React 19", "SQLite WAL", "Docker"],
+      "is_featured": true,
+      "sort_order": 2,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "jrn_3",
+      "kind": "education",
+      "title": "Pendidikan Tinggi Informatika",
+      "organization": "Kampus Bali",
+      "period_label": "2023 — Sekarang",
+      "summary": "Aktif di Dewan Perwakilan Mahasiswa (Komisi 2) serta mendalami rekayasa perangkat lunak, jaringan, dan keamanan siber.",
+      "tags": ["Software Engineering", "Networking", "Security"],
+      "is_featured": false,
+      "sort_order": 3,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "jrn_4",
+      "kind": "life",
+      "title": "Eksplorasi Jaringan, MikroTik & Server Mandiri",
+      "organization": "Self-Taught Lab",
+      "period_label": "2022 — Sekarang",
+      "summary": "Memulai perjalanan dari konfigurasi MikroTik, tunneling Tailscale/Cloudflare, hingga membangun server homelab otonom.",
+      "tags": ["MikroTik", "Cloudflare", "Linux"],
+      "is_featured": false,
+      "sort_order": 4,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "prj_1",
+      "slug": "agentdudul-platform",
+      "title": "AgentDudul Multi-Site Platform",
+      "category": "Fullstack & Infra",
+      "year_label": "2026",
+      "summary": "Monorepo Go + React 19 + SQLite WAL yang menggerakkan Portal 19 Utilitas AI/Media, Dudul WA Hub, Manajemen MikroTik v6, dan Dashboard Control Plane di Raspberry Pi 400.",
+      "tech_stack": ["Go", "React 19", "TypeScript", "SQLite", "Docker"],
+      "repo_url": "https://github.com/frengky21/agentdudul-platform",
+      "live_url": "https://agentdudul.my.id",
+      "cover_url": "",
+      "is_featured": true,
+      "sort_order": 1,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "prj_2",
+      "slug": "mikrotik-v6-manager",
+      "title": "MikroTik RouterOS v6 Control Plane",
+      "category": "Networking & Security",
+      "year_label": "2026",
+      "summary": "Manajemen jarak jauh RouterOS v6 via Binary API & FTP PASV dengan Reverse Anti-SSRF, Anti-Lockout Firewall Guard, Batch Voucher, dan Backup terenkripsi.",
+      "tech_stack": ["Go Binary API", "FTP PASV", "AES-256-GCM", "Tailscale"],
+      "repo_url": "",
+      "live_url": "https://dashboard.agentdudul.my.id",
+      "cover_url": "",
+      "is_featured": true,
+      "sort_order": 2,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "prj_3",
+      "slug": "dudul-wa-hub",
+      "title": "Dudul WA Hub & Voice Caller",
+      "category": "Automation & Bot",
+      "year_label": "2026",
+      "summary": "Gateway OpenWA + Bot Stiker & Pemutar Musik Telepon WA (whatsmeow + meowcaller) yang dikelola terpusat.",
+      "tech_stack": ["Go", "whatsmeow", "FFmpeg", "WebSockets"],
+      "repo_url": "",
+      "live_url": "https://wa.agentdudul.my.id",
+      "cover_url": "",
+      "is_featured": false,
+      "sort_order": 3,
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z"
+    }
+  ],
+  "skills": [
+    { "id": "skl_1", "category": "Backend", "name": "Go (Gin, Clean Architecture, SQLite/Postgres)", "level_pct": 90, "sort_order": 1, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "skl_2", "category": "Frontend", "name": "React 19, TypeScript, Vite & Motion UI", "level_pct": 86, "sort_order": 2, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "skl_3", "category": "Infra & Network", "name": "Docker, Caddy, Cloudflare Tunnel & MikroTik v6", "level_pct": 88, "sort_order": 3, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "skl_4", "category": "Security", "name": "OWASP Top 10, Anti-SSRF, RBAC & AES-256-GCM", "level_pct": 84, "sort_order": 4, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "skl_5", "category": "Automation", "name": "Python AI Workers (Whisper, Demucs, LaMa, InsightFace)", "level_pct": 80, "sort_order": 5, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "skl_6", "category": "Database", "name": "SQLite WAL, PostgreSQL, Schema Design & Migrasi", "level_pct": 85, "sort_order": 6, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" }
+  ],
+  "tracks": [
+    { "id": "trk_1", "title": "Homelab Midnight Lo-Fi (Synth)", "artist": "AgentDudul Ambient", "audio_url": "", "cover_url": "", "sort_order": 1, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" },
+    { "id": "trk_2", "title": "Bali Rain & Packet Flow (Synth)", "artist": "AgentDudul Ambient", "audio_url": "", "cover_url": "", "sort_order": 2, "created_at": "2026-12-17T00:00:00Z", "updated_at": "2026-12-17T00:00:00Z" }
+  ]
+}
