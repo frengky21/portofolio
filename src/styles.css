@@ -121,7 +121,18 @@ html, body {
   animation: vinylSpin 5s linear infinite;
 }
 
+@keyframes pfShotHit {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.75); }
+  25% { transform: translateX(-2px) scale(1.02); box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.25); border-color: var(--accent-2); }
+  60% { transform: translateX(2px) scale(0.99); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 transparent; }
+}
+
+.pf-shot-hit {
+  animation: pfShotHit 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .pf-vinyl-spin, .skeleton { animation: none !important; }
+  .pf-vinyl-spin, .skeleton, .pf-shot-hit { animation: none !important; }
   .pf-card, .pf-btn { transition: none !important; }
 }

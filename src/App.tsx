@@ -10,12 +10,17 @@ import {
   Code2,
   Compass,
   ExternalLink,
+  Footprints,
+  Gamepad2,
   GitBranch,
   GraduationCap,
   MapPin,
   Moon,
+  Rocket,
   Sparkles,
   Sun,
+  Volume2,
+  VolumeX,
 } from "lucide-react";
 import { AnimatedBackground } from "./components/AnimatedBackground";
 import { ParticleLogo } from "./components/ParticleLogo";
@@ -23,6 +28,7 @@ import { DraggableNametag } from "./components/DraggableNametag";
 import { Interactive3DShowcase } from "./components/Interactive3DShowcase";
 import { VinylMusicDock } from "./components/VinylMusicDock";
 import { InteractiveTerminal } from "./components/InteractiveTerminal";
+import { ArcadeMascotOverlay, MascotMode } from "./components/ArcadeMascotOverlay";
 
 const api = new AgentDudulApiClient();
 
@@ -40,6 +46,29 @@ export function App() {
   const [theme, setTheme] = useState<"dark" | "light">(() =>
     localStorage.getItem("pf_theme") === "light" ? "light" : "dark"
   );
+  const [mascotEnabled, setMascotEnabled] = useState<boolean>(() => {
+    const saved = localStorage.getItem("pf_mascot_on");
+    if (saved !== null) return saved === "1";
+    return !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  });
+  const [mascotMode, setMascotMode] = useState<MascotMode>(() =>
+    localStorage.getItem("pf_mascot_mode") === "jetpack" ? "jetpack" : "ground"
+  );
+  const [sfxEnabled, setSfxEnabled] = useState<boolean>(
+    () => localStorage.getItem("pf_mascot_sfx") === "1"
+  );
+
+  useEffect(() => {
+    localStorage.setItem("pf_mascot_on", mascotEnabled ? "1" : "0");
+  }, [mascotEnabled]);
+
+  useEffect(() => {
+    localStorage.setItem("pf_mascot_mode", mascotMode);
+  }, [mascotMode]);
+
+  useEffect(() => {
+    localStorage.setItem("pf_mascot_sfx", sfxEnabled ? "1" : "0");
+  }, [sfxEnabled]);
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
@@ -124,6 +153,36 @@ export function App() {
               <span className="pf-badge">
                 <Sparkles size={13} /> {profile.availability_badge}
               </span>
+            )}
+            <button
+              type="button"
+              className={mascotEnabled ? "pf-btn pf-btn-accent" : "pf-btn"}
+              onClick={() => setMascotEnabled((v) => !v)}
+              title="Aktifkan/Matikan Karakter Arcade"
+            >
+              <Gamepad2 size={15} /> {mascotEnabled ? "Mascot ON" : "Mascot OFF"}
+            </button>
+            {mascotEnabled && (
+              <>
+                <button
+                  type="button"
+                  className="pf-btn"
+                  onClick={() => setMascotMode((m) => (m === "ground" ? "jetpack" : "ground"))}
+                  title="Ganti Mode Gerak: Ground Runner vs Jetpack Free-Roam"
+                >
+                  {mascotMode === "ground" ? <Footprints size={14} /> : <Rocket size={14} />}
+                  {mascotMode === "ground" ? "Runner" : "Jetpack"}
+                </button>
+                <button
+                  type="button"
+                  className="pf-btn"
+                  onClick={() => setSfxEnabled((s) => !s)}
+                  title="Suara Tembakan Retro"
+                >
+                  {sfxEnabled ? <Volume2 size={14} /> : <VolumeX size={14} />}
+                  {sfxEnabled ? "SFX On" : "Mute"}
+                </button>
+              </>
             )}
             <button
               type="button"
@@ -262,6 +321,7 @@ export function App() {
       </main>
 
       <VinylMusicDock tracks={tracks} />
+      <ArcadeMascotOverlay enabled={mascotEnabled} mode={mascotMode} sfxEnabled={sfxEnabled} />
     </>
   );
 }
